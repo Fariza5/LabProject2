@@ -1,0 +1,6 @@
+<label for="fileInput">Choose File</label>
+<input type="file" id="fileInput" style="display:none" onchange="document.getElementById('fileName').textContent=this.files[0].name">
+<span id="fileName">No file chosen</span>
+<script>
+document.querySelector('label').onclick = ()=>document.getElementById('fileInput').click();
+</script>

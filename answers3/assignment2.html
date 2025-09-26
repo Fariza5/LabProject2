@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Responsive Nav</title>
+  <style>
+    body { margin: 0; font-family: Arial; }
+    nav { background: #333; padding: 10px; color: white; display: flex; justify-content: space-between; align-items: center; }
+    .menu { display: flex; gap: 15px; }
+    .menu a { color: white; text-decoration: none; }
+    .hamburger { display: none; cursor: pointer; }
+    @media (max-width: 600px) {
+      .menu { display: none; flex-direction: column; background: #333; position: absolute; top: 50px; width: 100%; }
+      .menu.show { display: flex; }
+      .hamburger { display: block; }
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <span>Logo</span>
+    <div class="hamburger" onclick="document.querySelector('.menu').classList.toggle('show')">&#9776;</div>
+    <div class="menu">
+      <a href="#">Home</a>
+      <a href="#">Shop</a>
+      <a href="#">About</a>
+      <a href="#">Contact</a>
+    </div>
+  </nav>
+</body>
+</html>

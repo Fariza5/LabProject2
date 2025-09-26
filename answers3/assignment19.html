@@ -1,0 +1,9 @@
+<p id="text" lang="en">Hello!</p>
+<button onclick="switchLang()">Switch Language</button>
+<script>
+function switchLang(){
+  const p = document.getElementById('text');
+  if(p.lang==='en'){ p.textContent='¡Hola!'; p.lang='es'; }
+  else{ p.textContent='Hello!'; p.lang='en'; }
+}
+</script>

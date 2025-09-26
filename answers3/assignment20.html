@@ -1,0 +1,13 @@
+<div id="drag" draggable="true" aria-grabbed="false" style="width:100px;height:100px;background:red;"></div>
+<div id="drop" style="width:200px;height:200px;border:2px dashed #000;margin-top:20px;"></div>
+<script>
+const drag = document.getElementById('drag');
+const drop = document.getElementById('drop');
+drag.addEventListener('dragstart', e=>drag.setAttribute('aria-grabbed','true'));
+drag.addEventListener('dragend', e=>drag.setAttribute('aria-grabbed','false'));
+drop.addEventListener('dragover', e=>e.preventDefault());
+drop.addEventListener('drop', e=>{
+  e.preventDefault();
+  drop.appendChild(drag);
+});
+</script>

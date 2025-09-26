@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <title>Accordion</title>
+  <style>
+    button { display: block; width: 100%; text-align: left; padding: 10px; background: #eee; border: none; cursor: pointer; }
+    .panel { display: none; padding: 10px; border: 1px solid #ccc; }
+  </style>
+</head>
+<body>
+  <button aria-expanded="false" aria-controls="panel1" onclick="togglePanel(this, 'panel1')">Section 1</button>
+  <div id="panel1" class="panel">Content for section 1</div>
+
+  <script>
+    function togglePanel(btn, id){
+      const panel = document.getElementById(id);
+      const expanded = btn.getAttribute('aria-expanded') === 'true';
+      btn.setAttribute('aria-expanded', !expanded);
+      panel.style.display = expanded ? 'none' : 'block';
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,10 @@
+<button onclick="toggleDark()">Toggle Dark Mode</button>
+<script>
+function toggleDark(){
+  document.body.classList.toggle('dark');
+}
+</script>
+<style>
+body { background: white; color: black; transition: 0.3s; }
+body.dark { background: black; color: white; }
+</style>
